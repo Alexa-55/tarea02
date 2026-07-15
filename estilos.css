@@ -1,0 +1,13 @@
+body{
+       background-color: rgb(125, 226, 43);
+        }
+        h1{
+            color: rgb(139, 75, 120);
+        }
+        form{
+            background-color: rgb(53, 105, 169);
+        padding: 20px;
+        border-radius: 5px;
+        width: 300px;
+        
+}
